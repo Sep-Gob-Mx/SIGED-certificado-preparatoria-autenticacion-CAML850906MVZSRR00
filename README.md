@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CAML850906MVZSRR00
+CAML850906MVZSRR00
